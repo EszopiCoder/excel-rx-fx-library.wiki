@@ -1,6 +1,6 @@
 ## Adjusted Age (Corrected Age)
 **Function**
-- `RX_PEDS_ADJAGE(age,GA)`
+- `RX_PEDS_ADJAGE(Age,GA)`
 
 **Equation**
 - AdjAge = Chronological Age - ((40 - GA) / 4)
@@ -9,7 +9,7 @@
 
 | Name | Type | Required | Notes |
 | --- | --- | --- | --- |
-| `age` | number | Yes | Age in **months**. |
+| `Age` | number | Yes | Age in **months**. |
 | `GA` | number | Yes | Gestational age: Age from date of mother's first day of last menstrual period to date of birth in weeks. |
 
 **Returns**
@@ -20,7 +20,7 @@
 
 ## Estimated Glomerular Filtration Rate (eGFR)
 **Function**
-- `RX_PEDS_GFR_BS(height,sCr,[metric])`
+- `RX_PEDS_GFR_BS(Height,sCr,[Metric])`
 
 **Equation**
 
@@ -32,9 +32,9 @@
 
 | Name | Type | Required | Notes |
 | --- | --- | --- | --- |
-| `height` | String | Yes | Height in centimeters or inches. Height in inches may be formatted as 5'10". |
+| `Height` | String | Yes | Height in centimeters or inches. Height in inches may be formatted as 5'10". |
 | `sCr` | Number | Yes | Serum creatinine in mg/dL. |
-| `metric` | Boolean | No | Measurement units of height. [True=Metric (Default); False=US] |
+| `Metric` | Boolean | No | Measurement units of height. [True=Metric (Default); False=US] |
 
 **Returns**
 
