@@ -1,6 +1,6 @@
 ## Correction Factor (CF) Dosing
 **Function**
-- `RX_DM_CF(TDD,Actual,[Target],[Rapid])`
+- `Rx_DM_CF(TDD,Actual,[Target],[Rapid])`
 
 
 **Equations**
@@ -36,15 +36,15 @@
 
 | Generic | Brand | Type |
 | --- | --- | --- |
-| Aspart | Novolog | Rapid |
-| Lispro | Humalog | Rapid |
-| Glulisine | Apidra | Rapid |
-| N/A | Humulin R | Regular |
-| N/A | Novolin R | Regular |
+| Aspart | Novolog<sup>&reg;</sup> | Rapid |
+| Lispro | Humalog<sup>&reg;</sup> | Rapid |
+| Glulisine | Apidra<sup>&reg;</sup> | Rapid |
+| N/A | Humulin R<sup>&reg;</sup> | Regular |
+| N/A | Novolin R<sup>&reg;</sup> | Regular |
 
 ## Carbohydrate Counting (CC) Dosing
 **Function**
-- `RX_DM_CC(TDD,Carbs)`
+- `Rx_DM_CC(TDD,Carbs)`
 
 
 **Equations**
