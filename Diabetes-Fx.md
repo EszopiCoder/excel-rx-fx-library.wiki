@@ -1,6 +1,6 @@
 ## Correction Factor (CF) Dosing
 **Function**
-- `RX_DM_CF(TDD,actual,[target],[rapid])`
+- `RX_DM_CF(TDD,Actual,[Target],[Rapid])`
 
 
 **Equations**
@@ -16,9 +16,9 @@
 | Name | Type | Required | Notes |
 | --- | --- | --- | --- |
 | `TDD` | Number | Yes | Total daily dose (basal+bolus) in units. |
-| `actual` | Number | Yes | Actual blood glucose level before meal in mg/dL. |
-| `target` | Number | No | Target blood glucose level in mg/dL. (Default: 140 mg/dL) |
-| `rapid` | Boolean | No | Type of insulin. [TRUE=Rapid (Default) or FALSE=Regular] |
+| `Actual` | Number | Yes | Actual blood glucose level before meal in mg/dL. |
+| `Target` | Number | No | Target blood glucose level in mg/dL. (Default: 140 mg/dL) |
+| `Rapid` | Boolean | No | Type of insulin. [TRUE=Rapid (Default) or FALSE=Regular] |
 
 **Returns**
 
@@ -44,7 +44,7 @@
 
 ## Carbohydrate Counting (CC) Dosing
 **Function**
-- `RX_DM_CC(TDD,carbs)`
+- `RX_DM_CC(TDD,Carbs)`
 
 
 **Equations**
@@ -59,7 +59,7 @@
 | Name | Type | Required | Notes |
 | --- | --- | --- | --- |
 | `TDD` | Number | Yes | Total daily dose (basal+bolus) in units. |
-| `carbs` | Number | Yes | Meal carbohydrates in grams. |
+| `Carbs` | Number | Yes | Meal carbohydrates in grams. |
 
 **Returns**
 
