@@ -1,6 +1,6 @@
 ## Creatinine Clearance (CrCl)
 **Function**
-- `RX_CRCL_CG(Age,Weight,sCr,Female,[Metric])`
+- `Rx_CrCl_CG(Age,Weight,sCr,Female,[Metric])`
 
 
 **Equation**
@@ -24,8 +24,8 @@
 
 ## Estimated Glomerular Filtration Rate (eGFR)
 **Functions**
-- `RX_GFR_MDRD(Age,sCr,Female,Black)`
-- `RX_GFR_CKDEPI(Age,sCr,Female,Black)`
+- `Rx_GFR_MDRD(Age,sCr,Female,Black)`
+- `Rx_GFR_CKDEPI(Age,sCr,Female,Black)`
 
 **Equations**
 
