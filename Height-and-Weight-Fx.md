@@ -1,6 +1,6 @@
 ## Body Mass Index (BMI)
 **Function**
-- `RX_BMI(Height,Weight,[Metric])`
+- `Rx_BMI(Height,Weight,[Metric])`
 
 
 **Equation**
@@ -22,8 +22,8 @@
 
 ## Body Surface Area (BSA)
 **Functions**
-- `RX_BSA_DUBOIS(Height,Weight,[Metric])`
-- `RX_BSA_MOSTELLER(Height,Weight,[Metric])`
+- `Rx_BSA_DuBois(Height,Weight,[Metric])`
+- `Rx_BSA_Mosteller(Height,Weight,[Metric])`
 
 
 **Equations**
@@ -49,7 +49,7 @@
 
 ## Ideal Body Weight (IBW)
 **Function**
-- `RX_IBW_DEVINE(Height,Female,[Metric])`
+- `Rx_IBW_Devine(Height,Female,[Metric])`
 
 
 **Equations**
@@ -75,7 +75,7 @@
 
 ## Adjusted Body Weight (AdjBW)
 **Function**
-- `RX_ADJBW(Height,Weight,Female,[Metric])`
+- `Rx_AdjBW(Height,Weight,Female,[Metric])`
 
 
 **Equation**
