@@ -1,0 +1,33 @@
+# Welcome to the RxFxLibrary Wiki!
+
+To begin, please follow the instructions for [installation](https://github.com/EszopiCoder/excel-rx-fx-library/wiki/Installation). Click on a page to get more information on a specific function.
+If you have any questions or would like to request a new function, please contact EszopiCoder at pharm.coder@gmail.com
+
+## List of Current Functions:
+### Height and Weight
+- [Body Mass Index (BMI)](https://github.com/EszopiCoder/excel-rx-fx-library/wiki/Height-and-Weight-Fx#body-mass-index-bmi)
+- [Body Surface Area (BSA); Du Bois and Mosteller](https://github.com/EszopiCoder/excel-rx-fx-library/wiki/Height-and-Weight-Fx#body-surface-area-bsa)
+- [Ideal Body Weight (IBW); Devine](https://github.com/EszopiCoder/excel-rx-fx-library/wiki/Height-and-Weight-Fx#ideal-body-weight-ibw)
+- [Adjusted Body Weight (AdjBW); Devine](https://github.com/EszopiCoder/excel-rx-fx-library/wiki/Height-and-Weight-Fx#adjusted-body-weight-adjbw)
+### Renal
+- [Creatinine Clearance; Cockcroft-Gault](https://github.com/EszopiCoder/excel-rx-fx-library/wiki/Renal-Fx#creatinine-clearance-crcl)
+- [Estimated Glomerular Filtration Rate (eGFR); CKDEPI and MDRD](https://github.com/EszopiCoder/excel-rx-fx-library/wiki/Renal-Fx#estimated-glomerular-filtration-rate-egfr)
+### Diabetes
+- [Correction Factor Dosing](https://github.com/EszopiCoder/excel-rx-fx-library/wiki/Diabetes-Fx#correction-factor-cf-dosing)
+- [Carbohydrate Counting Dosing](https://github.com/EszopiCoder/excel-rx-fx-library/wiki/Diabetes-Fx#carbohydrate-counting-cc-dosing)
+### Pediatrics
+- [Adjusted Age (or Corrected Age)](https://github.com/EszopiCoder/excel-rx-fx-library/wiki/Pediatric-Fx#adjusted-age-corrected-age)
+- [Estimated Glomerular Filtration Rate (eGFR); Bedside-Schwartz](https://github.com/EszopiCoder/excel-rx-fx-library/wiki/Pediatric-Fx#estimated-glomerular-filtration-rate-egfr)
+
+## Parameter Units:
+| Name | Parameter(s) | Metric | US | Other |
+| --- | --- | --- | --- | --- |
+| Height | `height` | centimeters | inches |
+| Weight | `weight` | kilograms | pounds |
+| Age | `age` | | | years/months* |
+| Serum Creatinine | `sCr` | mg/dL |
+| Blood sugar | `actual`, `target` | mg/dL |
+| Insulin dose | `TDD` | | | units |
+| Carbohydrates | `carbs` | grams |
+
+*Only provide age in months for the [adjusted age formula](https://github.com/EszopiCoder/excel-rx-fx-library/wiki/Pediatric-Fx#adjusted-age-corrected-age)
