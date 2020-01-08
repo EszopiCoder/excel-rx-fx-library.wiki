@@ -1,6 +1,6 @@
 ## Adjusted Age (Corrected Age)
 **Function**
-- `RX_PEDS_ADJAGE(Age,GA)`
+- `Rx_PEDS_AdjAge(Age,GA)`
 
 **Equation**
 - AdjAge = Chronological Age - ((40 - GA) / 4)
@@ -20,7 +20,7 @@
 
 ## Estimated Glomerular Filtration Rate (eGFR)
 **Function**
-- `RX_PEDS_GFR_BS(Height,sCr,[Metric])`
+- `Rx_PEDS_GFR_BS(Height,sCr,[Metric])`
 
 **Equation**
 
