@@ -1,6 +1,6 @@
 ## Body Mass Index (BMI)
 **Function**
-- `RX_BMI(height,weight,[metric])`
+- `RX_BMI(Height,Weight,[Metric])`
 
 
 **Equation**
@@ -10,9 +10,9 @@
 
 | Name | Type | Required | Notes |
 | --- | --- | --- | --- |
-| `height` | String | Yes | Height in centimeters or inches. Height in inches may be formatted as 5'10". |
-| `weight` | Number | Yes | Weight in kilograms or pounds. |
-| `metric` | Boolean | No | Measurement units of height and weight. [True=Metric (Default); False=US] |
+| `Height` | String | Yes | Height in centimeters or inches. Height in inches may be formatted as 5'10". |
+| `Weight` | Number | Yes | Weight in kilograms or pounds. |
+| `Metric` | Boolean | No | Measurement units of height and weight. [True=Metric (Default); False=US] |
 
 **Returns**
 
@@ -22,8 +22,8 @@
 
 ## Body Surface Area (BSA)
 **Functions**
-- `RX_BSA_DUBOIS(height,weight,[metric])`
-- `RX_BSA_MOSTELLER(height,weight,[metric])`
+- `RX_BSA_DUBOIS(Height,Weight,[Metric])`
+- `RX_BSA_MOSTELLER(Height,Weight,[Metric])`
 
 
 **Equations**
@@ -37,9 +37,9 @@
 
 | Name | Type | Required | Notes |
 | --- | --- | --- | --- |
-| `height` | String | Yes | Height in centimeters or inches. Height in inches may be formatted as 5'10". |
-| `weight` | Number | Yes | Weight in kilograms or pounds. |
-| `metric` | Boolean | No | Measurement units of height and weight. [True=Metric (Default); False=US] |
+| `Height` | String | Yes | Height in centimeters or inches. Height in inches may be formatted as 5'10". |
+| `Weight` | Number | Yes | Weight in kilograms or pounds. |
+| `Metric` | Boolean | No | Measurement units of height and weight. [True=Metric (Default); False=US] |
 
 **Returns**
 
@@ -49,7 +49,7 @@
 
 ## Ideal Body Weight (IBW)
 **Function**
-- `RX_IBW_DEVINE(height,female,[metric])`
+- `RX_IBW_DEVINE(Height,Female,[Metric])`
 
 
 **Equations**
@@ -63,9 +63,9 @@
 
 | Name | Type | Required | Notes |
 | --- | --- | --- | --- |
-| `height` | String | Yes | Height in centimeters or inches. Height in inches may be formatted as 5'10". |
-| `female` | Boolean | Yes | Sex. [True=Female; False=Male] |
-| `metric` | Boolean | No | Measurement units of height. [True=Metric (Default); False=US] |
+| `Height` | String | Yes | Height in centimeters or inches. Height in inches may be formatted as 5'10". |
+| `Female` | Boolean | Yes | Sex. [True=Female; False=Male] |
+| `Metric` | Boolean | No | Measurement units of height. [True=Metric (Default); False=US] |
 
 **Returns**
 
@@ -75,7 +75,7 @@
 
 ## Adjusted Body Weight (AdjBW)
 **Function**
-- `RX_ADJBW(height,weight,female,[metric])`
+- `RX_ADJBW(Height,Weight,Female,[Metric])`
 
 
 **Equation**
@@ -85,10 +85,10 @@
 
 | Name | Type | Required | Notes |
 | --- | --- | --- | --- |
-| `height` | String | Yes | Height in centimeters or inches. Height in inches may be formatted as 5'10". |
-| `weight` | Number | Yes | Weight in kilograms or pounds. |
-| `female` | Boolean | Yes | Sex. [True=Female; False=Male] |
-| `metric` | Boolean | No | Measurement units of height and weight. [True=Metric (Default); False=US] |
+| `Height` | String | Yes | Height in centimeters or inches. Height in inches may be formatted as 5'10". |
+| `Weight` | Number | Yes | Weight in kilograms or pounds. |
+| `Female` | Boolean | Yes | Sex. [True=Female; False=Male] |
+| `Metric` | Boolean | No | Measurement units of height and weight. [True=Metric (Default); False=US] |
 
 **Returns**
 
