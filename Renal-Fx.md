@@ -1,6 +1,6 @@
 ## Creatinine Clearance (CrCl)
 **Function**
-- `RX_CRCL_CG(age,weight,sCr,female,[metric])`
+- `RX_CRCL_CG(Age,Weight,sCr,Female,[Metric])`
 
 
 **Equation**
@@ -10,11 +10,11 @@
 
 | Name | Type | Required | Notes |
 | --- | --- | --- | --- |
-| `age` | Number | Yes | Age in years. |
-| `weight` | Number | Yes | Weight in kilograms or pounds. |
+| `Age` | Number | Yes | Age in years. |
+| `Weight` | Number | Yes | Weight in kilograms or pounds. |
 | `sCr` | Number | Yes | Serum creatinine in mg/dL. |
-| `female` | Boolean | Yes | Sex. [True=Female; False=Male] |
-| `metric` | Boolean | No | Measurement units of height and weight. [True=Metric (Default); False=US] |
+| `Female` | Boolean | Yes | Sex. [True=Female; False=Male] |
+| `Metric` | Boolean | No | Measurement units of height and weight. [True=Metric (Default); False=US] |
 
 **Returns**
 
@@ -24,8 +24,8 @@
 
 ## Estimated Glomerular Filtration Rate (eGFR)
 **Functions**
-- `RX_GFR_MDRD(age,sCr,female,black)`
-- `RX_GFR_CKDEPI(age,sCr,female,black)`
+- `RX_GFR_MDRD(Age,sCr,Female,Black)`
+- `RX_GFR_CKDEPI(Age,sCr,Female,Black)`
 
 **Equations**
 
@@ -38,10 +38,10 @@
 
 | Name | Type | Required | Notes |
 | --- | --- | --- | --- |
-| `age` | Number | Yes | Age in years. |
+| `Age` | Number | Yes | Age in years. |
 | `sCr` | Number | Yes | Serum creatinine in mg/dL. |
-| `female` | Boolean | Yes | Sex. [True=Female; False=Male] |
-| `black` | Boolean | Yes | Race. [True=Black; False=Non-black] |
+| `Female` | Boolean | Yes | Sex. [True=Female; False=Male] |
+| `Black` | Boolean | Yes | Race. [True=Black; False=Non-black] |
 
 **Returns**
 
