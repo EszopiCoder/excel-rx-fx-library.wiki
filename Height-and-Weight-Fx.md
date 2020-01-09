@@ -111,8 +111,8 @@
 | Intuitive (Female) | IBW = 45.5kg - 2.3kg for each in below 60 inches |
 | Baseline (Male) | IBW = 50kg - 0.833kg for each inch below 60 inches |
 | Baseline (Female) | IBW = 45.5kg - 0.758kg for each inch below 60 inches |
-| Hume (Male) | IBW = (0.3281 * Weight) + (0.33939 * Height) |
-| Hume (Female) | IBW = (0.29569 * Weight) + (0.41813 * Height) |
+| Hume (Male) | IBW = (0.3281 * Weight) + (0.33939 * Height) - 29.5336 |
+| Hume (Female) | IBW = (0.29569 * Weight) + (0.41813 * Height) - 43.2933 |
 
 **Parameters**
 
