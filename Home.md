@@ -23,12 +23,12 @@ If you have any questions or would like to request a new function, please contac
 ## Parameter Units:
 | Name | Parameter(s) | Metric | US | Other |
 | --- | --- | --- | --- | --- |
-| Height | `height` | centimeters | inches |
-| Weight | `weight` | kilograms | pounds |
-| Age | `age` | | | years/months* |
+| Height | `Height` | centimeters | inches |
+| Weight | `Weight` | kilograms | pounds |
+| Age | `Age` | | | years/months* |
 | Serum Creatinine | `sCr` | mg/dL |
-| Blood sugar | `actual`, `target` | mg/dL |
+| Blood sugar | `Actual`, `Target` | mg/dL |
 | Insulin dose | `TDD` | | | units |
-| Carbohydrates | `carbs` | grams |
+| Carbohydrates | `Carbs` | grams |
 
 *Only provide age in months for the [adjusted age formula](https://github.com/EszopiCoder/excel-rx-fx-library/wiki/Pediatric-Fx#adjusted-age-corrected-age)
