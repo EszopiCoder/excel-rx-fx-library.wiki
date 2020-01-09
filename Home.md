@@ -7,8 +7,9 @@ If you have any questions or would like to request a new function, please contac
 ### Height and Weight
 - [Body Mass Index (BMI)](https://github.com/EszopiCoder/excel-rx-fx-library/wiki/Height-and-Weight-Fx#body-mass-index-bmi)
 - [Body Surface Area (BSA); Du Bois and Mosteller](https://github.com/EszopiCoder/excel-rx-fx-library/wiki/Height-and-Weight-Fx#body-surface-area-bsa)
-- [Ideal Body Weight (IBW); Devine](https://github.com/EszopiCoder/excel-rx-fx-library/wiki/Height-and-Weight-Fx#ideal-body-weight-ibw)
+- [Ideal Body Weight (IBW) Over 60 Inches; Devine](https://github.com/EszopiCoder/excel-rx-fx-library/wiki/Height-and-Weight-Fx#ideal-body-weight-ibw-over-60-inches)
 - [Adjusted Body Weight (AdjBW); Devine](https://github.com/EszopiCoder/excel-rx-fx-library/wiki/Height-and-Weight-Fx#adjusted-body-weight-adjbw)
+- [Ideal Body Weight (IBW) Under 60 Inches; Intuitive, Baseline, and Hume](https://github.com/EszopiCoder/excel-rx-fx-library/wiki/Height-and-Weight-Fx#ideal-body-weight-ibw-under-60-inches)
 ### Renal
 - [Creatinine Clearance; Cockcroft-Gault](https://github.com/EszopiCoder/excel-rx-fx-library/wiki/Renal-Fx#creatinine-clearance-crcl)
 - [Estimated Glomerular Filtration Rate (eGFR); CKDEPI and MDRD](https://github.com/EszopiCoder/excel-rx-fx-library/wiki/Renal-Fx#estimated-glomerular-filtration-rate-egfr)
