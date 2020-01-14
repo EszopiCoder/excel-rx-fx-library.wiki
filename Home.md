@@ -3,6 +3,9 @@
 To begin, please follow the instructions for [installation](https://github.com/EszopiCoder/excel-rx-fx-library/wiki/Installation). Click on a page to get more information on a specific function.
 If you have any questions or would like to request a new function, please contact EszopiCoder at pharm.coder@gmail.com
 
+
+Troubleshooting or having other issues? See the [FAQ page](https://github.com/EszopiCoder/excel-rx-fx-library/wiki/FAQ) for more info
+
 ## List of Current Functions:
 ### Height and Weight
 - [Body Mass Index (BMI)](https://github.com/EszopiCoder/excel-rx-fx-library/wiki/Height-and-Weight-Fx#body-mass-index-bmi)
