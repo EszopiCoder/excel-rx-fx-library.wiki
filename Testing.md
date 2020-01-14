@@ -1,3 +1,6 @@
+# Testing the Functions
+Each of these functions were tested using the following parameters. Outputs should be the same for some inputs.
+
 ## Body Mass Index (BMI)
 | `Height` | `Weight` | `Metric` | Output |
 | --- | --- | --- | --- |
