@@ -7,3 +7,4 @@
   * [Renal Fx](https://github.com/EszopiCoder/excel-rx-fx-library/wiki/Renal-Fx)
   * [Diabetes Fx](https://github.com/EszopiCoder/excel-rx-fx-library/wiki/Diabetes-Fx)
   * [Pediatric Fx](https://github.com/EszopiCoder/excel-rx-fx-library/wiki/Pediatric-Fx)
+* [Testing](https://github.com/EszopiCoder/excel-rx-fx-library/wiki/Testing)
