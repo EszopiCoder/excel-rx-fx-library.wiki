@@ -28,15 +28,23 @@ Each of these functions were tested using the following parameters. Outputs shou
 | 173 | 64 | TRUE | 1.754 |
 | 173 | 64 | | 1.754 |
 
-## Ideal Body Weight (IBW) Over 60 Inches
+## Ideal Body Weight (IBW)
+**Devine Formula**
+
 | `Height` | `Female` | `Metric` | Output |
 | --- | --- | --- | --- |
 | 5'9" | TRUE | FALSE | 66.2 |
 | 69 | TRUE | FALSE | 66.2 |
 | 173 | FALSE | TRUE | 68.654 |
 | 173 | FALSE | | 68.654 |
+| 4'9" | TRUE | FALSE | 38.600 |
+| 57 | TRUE | FALSE | 38.600 |
+| 145 | FALSE | TRUE | 43.299 |
+| 145 | FALSE | | 43.299 |
 
 ## Adjusted Body Weight (AdjBW)
+**Devine Formula**
+
 | `Height` | `Weight` | `Female` | `Metric` | Output |
 | --- | --- | --- | --- | --- |
 | 5'9" | 230 | TRUE | FALSE | 81.451 |
@@ -44,17 +52,16 @@ Each of these functions were tested using the following parameters. Outputs shou
 | 173 | 100 | FALSE | TRUE | 81.192 |
 | 173 | 100 | FALSE | | 81.192 |
 
+## Lean Body Weight (LBW)
+| `Height` | `Weight` | `Female` | `Metric` | Output |
+| --- | --- | --- | --- | --- |
+| 5'9" | 230 | TRUE | FALSE | 56.667 |
+| 69 | 230 | TRUE | FALSE | 56.667 |
+| 173 | 100 | FALSE | TRUE | 54.746 |
+| 173 | 100 | FALSE | | 54.746 |
+
 ## Ideal Body Weight (IBW) Under 60 Inches
-**Intuitive**
-
-| `Height` | `Female` | `Metric` | Output |
-| --- | --- | --- | --- |
-| 4'9" | TRUE | FALSE | 38.600 |
-| 57 | TRUE | FALSE | 38.600 |
-| 145 | FALSE | TRUE | 43.299 |
-| 145 | FALSE | | 43.299 |
-
-**Baseline**
+**Baseline Method**
 
 | `Height` | `Female` | `Metric` | Output |
 | --- | --- | --- | --- |
@@ -63,7 +70,16 @@ Each of these functions were tested using the following parameters. Outputs shou
 | 145 | FALSE | TRUE | 47.572 |
 | 145 | FALSE | | 47.572 |
 
-**Hume**
+**BMI Method**
+
+| `Height` | `Female` | `Metric` | Output |
+| --- | --- | --- | --- |
+| 4'9" | TRUE | FALSE | 41.064 |
+| 57 | TRUE | FALSE | 41.064 |
+| 145 | FALSE | TRUE | 45.262 |
+| 145 | FALSE | | 45.262 |
+
+**Hume Method**
 
 | `Height` | `Weight` | `Female` | `Metric` | Output |
 | --- | --- | --- | --- | --- |
@@ -73,6 +89,8 @@ Each of these functions were tested using the following parameters. Outputs shou
 | 145 | 39 | FALSE | | 32.474 |
 
 ## Creatinine Clearance (CrCl)
+**Cockcroft-Gault Formula**
+
 | `Age` | `Weight` | `sCr` | `Female` | `Metric` | Output |
 | --- | --- | --- | --- | --- | --- |
 | 50 | 150 | 0.9 | TRUE | FALSE | 80.324 |
@@ -81,7 +99,7 @@ Each of these functions were tested using the following parameters. Outputs shou
 | 50 | 70 | 0.9 | TRUE | | 82.639 |
 
 ## Glomerular Filtration Rate (GFR)
-**CKDEPI**
+**CKDEPI Formula**
 
 | `Age` | `sCr` | `Femae` | `Black` | Output |
 | --- | --- | --- | --- | --- |
@@ -90,7 +108,7 @@ Each of these functions were tested using the following parameters. Outputs shou
 | 50 | 0.9 | FALSE | TRUE | 115.018 |
 | 50 | 0.9 | FALSE | FALSE | 99.239 |
 
-**MDRD**
+**MDRD Formula**
 
 | `Age` | `sCr` | `Female` | `Black` | Output |
 | --- | --- | --- | --- | --- |
@@ -122,7 +140,7 @@ Each of these functions were tested using the following parameters. Outputs shou
 | 12 | 15 | 5.75 |
 
 ## Pediatric Glomerular Filtration Rate (GFR)
-**Bedside-Schwartz**
+**Bedside-Schwartz Formula**
 
 | `Height` | `sCr` | `Metric` | Output |
 | --- | --- | --- | --- |
