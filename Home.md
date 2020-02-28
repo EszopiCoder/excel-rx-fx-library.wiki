@@ -10,9 +10,10 @@ Troubleshooting or having other issues? See the [FAQ page](https://github.com/Es
 ### Height and Weight
 - [Body Mass Index (BMI)](https://github.com/EszopiCoder/excel-rx-fx-library/wiki/Height-and-Weight-Fx#body-mass-index-bmi)
 - [Body Surface Area (BSA); Du Bois and Mosteller](https://github.com/EszopiCoder/excel-rx-fx-library/wiki/Height-and-Weight-Fx#body-surface-area-bsa)
-- [Ideal Body Weight (IBW) Over 60 Inches; Devine](https://github.com/EszopiCoder/excel-rx-fx-library/wiki/Height-and-Weight-Fx#ideal-body-weight-ibw-over-60-inches)
+- [Ideal Body Weight (IBW); Devine](https://github.com/EszopiCoder/excel-rx-fx-library/wiki/Height-and-Weight-Fx#ideal-body-weight-ibw)
 - [Adjusted Body Weight (AdjBW); Devine](https://github.com/EszopiCoder/excel-rx-fx-library/wiki/Height-and-Weight-Fx#adjusted-body-weight-adjbw)
-- [Ideal Body Weight (IBW) Under 60 Inches; Intuitive, Baseline, and Hume](https://github.com/EszopiCoder/excel-rx-fx-library/wiki/Height-and-Weight-Fx#ideal-body-weight-ibw-under-60-inches)
+- [Lean Body Weight (LBW)](https://github.com/EszopiCoder/excel-rx-fx-library/wiki/Height-and-Weight-Fx#lean-body-weight-lbw)
+- [Ideal Body Weight (IBW) Under 60 Inches; Baseline, BMI, and Hume](https://github.com/EszopiCoder/excel-rx-fx-library/wiki/Height-and-Weight-Fx#ideal-body-weight-ibw-under-60-inches)
 ### Renal
 - [Creatinine Clearance; Cockcroft-Gault](https://github.com/EszopiCoder/excel-rx-fx-library/wiki/Renal-Fx#creatinine-clearance-crcl)
 - [Estimated Glomerular Filtration Rate (eGFR); CKDEPI and MDRD](https://github.com/EszopiCoder/excel-rx-fx-library/wiki/Renal-Fx#estimated-glomerular-filtration-rate-egfr)
