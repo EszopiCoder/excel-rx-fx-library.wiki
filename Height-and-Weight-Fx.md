@@ -20,6 +20,19 @@
 | --- | --- |
 | Number | BMI in kg/m<sup>2</sup>. |
 
+**Interpretation**
+
+| BMI | Weight Status |
+| --- | --- |
+| Below 18.5 | Underweight |
+| 18.5-24.9 | Normal or Healthy Weight |
+| 25.0-29.9 | Overweight |
+| 30.0 and Above | Obese |
+
+**References**
+- [Keys A, Fidanza F, Karvonen MJ, et al. Indices of relative weight and obesity. *J Chronic Dis*. 1972;25:329-43.](https://www.ncbi.nlm.nih.gov/pubmed/4650929)
+- [Centers for Disease Control and Prevention (CDC)](https://www.cdc.gov/healthyweight/assessing/bmi/adult_bmi/index.html)
+
 ## Body Surface Area (BSA)
 **Functions**
 - `Rx_BSA_DuBois(Height,Weight,[Metric])`
@@ -46,6 +59,10 @@
 | Type | Notes |
 | --- | --- |
 | Number | BSA in m<sup>2</sup>. |
+
+**References**
+- [Du Bois D, Du Bois EF. Clinical calorimetry. Tenth paper. A formula to estimate the approximate surface area if height and weight be known. *Arch Intern Med*. 1916;17:863.](https://www.ncbi.nlm.nih.gov/pubmed/2520314)
+- [Mosteller RD. Simplified calculation of body-surface area. *N Engl J Med*. 1987;317:1098.](https://www.ncbi.nlm.nih.gov/pubmed/3657876)
 
 ## Ideal Body Weight (IBW)
 **Function**
