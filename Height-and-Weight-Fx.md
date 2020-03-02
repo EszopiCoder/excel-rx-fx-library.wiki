@@ -75,6 +75,12 @@
 | --- | --- |
 | Devine (Male) | IBW = 50kg + 2.3kg for each inch above/below 60 inches |
 | Devine (Female) | IBW = 45.5kg + 2.3kg for each inch above/below 60 inches |
+| Hamwi (Male) | IBW = 106lbs + 6lbs for each inch above/below 60 inches |
+| Hamwi (Female) | IBW = 100lbs + 5lbs for each inch above/below 60 inches |
+| Miller (Male) | IBW = 56.2kg + 1.41kg for each inch above/below 60 inches |
+| Miller (Female) | IBW = 53.1kg + 1.36kg for each inch above/below 60 inches |
+| Robinson (Male) | IBW = 52kg + 1.9kg for each inch above/below 60 inches |
+| Robinson (Female) | IBW = 49kg + 1.7kg for each inch above/below 60 inches |
 
 **Parameters**
 
@@ -89,6 +95,12 @@
 | Type | Notes |
 | --- | --- |
 | Number | IBW in kilograms. |
+
+**References**
+- [Devine BJ. Case number 25: Gentamicin therapy. *Drug Intell Clin Pharm*. 1974;8:650-5.](https://doi.org/10.1177/106002807400801104)
+- [Hamwi GJ. Therapy: changing dietary concepts. New York: American Diabetes Association; 1964.](https://scholar.google.com/scholar_lookup?title=Therapy:+changing+dietary+concepts&author=GJ+Hamwi&publication_year=1964&)
+- [Miller DR, Carlson JD, Lloyd BJ, Day BJ. Determining ideal body weight (and mass). *Am J Hosp Pharm*. 1983;40:1622–5.](https://scholar.google.com/scholar_lookup?journal=Am+J+Hosp+Pharm&title=Determining+ideal+body+weight+(and+mass)&author=DR+Miller&author=JD+Carlson&author=BJ+Lloyd&author=BJ+Day&volume=40&publication_year=1983&pages=1622-5&)
+- [Robinson JD, Lupkiewicz SM, Palenik L, Lopez LM, Ariet M. Determination of ideal body weight for drug dosage calculations. *Am J Hosp Pharm*. 1983;40:1016–9.](https://www.ncbi.nlm.nih.gov/pubmed/6869387)
 
 ## Adjusted Body Weight (AdjBW)
 **Function**
@@ -112,6 +124,14 @@
 | Type | Notes |
 | --- | --- |
 | Number | AdjBW in kilograms. |
+
+**Notes**
+- Only use in obese patients (if a patient’s actual weight is 20-30% over his or her ideal body weight)
+
+**References**
+- [Blouin RA, Mann HJ, Griffen WO, et al. Tobramycin pharmacokinetics in morbidly obese patients. *Clin Pharmacol Ther*. 1979;26:508-12.](https://www.ncbi.nlm.nih.gov/pubmed/487698)
+- [Bauer LA, Blouin RA, Griffen WO, et al. Amikacin pharmacokinetics in morbidly obese patients. *Am J Hosp Pharm*. 1980;37:519-22](https://www.ncbi.nlm.nih.gov/pubmed/7377215)
+- [Bauer LA, Edwards WA, Dellinger EP, et al. Influence of weight on aminoglycoside pharmacokinetics in normal weight and morbidly obese patients. *Eur J Clin Pharmacol*. 1983;24:643-7.](https://www.ncbi.nlm.nih.gov/pubmed/6873144)
 
 ## Lean Body Weight (LBW)
 **Function**
@@ -139,6 +159,12 @@
 | Type | Notes |
 | --- | --- |
 | Number | LBW in kilograms. |
+
+**Notes**
+- Only use in obese patients (if a patient’s actual weight is 20-30% over his or her ideal body weight)
+
+**References**
+- [Janmahasatian S, Duffull SB, Ash S, et al. Quantification of lean body weight. *Clin Pharmacokinet*. 2000;39:215-31.](https://www.ncbi.nlm.nih.gov/pubmed/16176118)
 
 ## Ideal Body Weight (IBW) Under 60 Inches
 **Functions**
