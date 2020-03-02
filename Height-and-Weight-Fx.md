@@ -73,14 +73,14 @@
 
 | Name | Equation |
 | --- | --- |
-| Devine (Male) | IBW = 50kg + 2.3kg for each inch above/below 60 inches |
-| Devine (Female) | IBW = 45.5kg + 2.3kg for each inch above/below 60 inches |
-| Hamwi (Male) | IBW = 106lbs + 6lbs for each inch above/below 60 inches |
-| Hamwi (Female) | IBW = 100lbs + 5lbs for each inch above/below 60 inches |
-| Miller (Male) | IBW = 56.2kg + 1.41kg for each inch above/below 60 inches |
-| Miller (Female) | IBW = 53.1kg + 1.36kg for each inch above/below 60 inches |
-| Robinson (Male) | IBW = 52kg + 1.9kg for each inch above/below 60 inches |
-| Robinson (Female) | IBW = 49kg + 1.7kg for each inch above/below 60 inches |
+| Devine (Male) | IBW = 50kg + 2.3kg * [(Height in inches) - 60] |
+| Devine (Female) | IBW = 45.5kg + 2.3kg * [(Height in inches) - 60] |
+| Hamwi (Male) | IBW = 106lbs + 6lbs * [(Height in inches) - 60] |
+| Hamwi (Female) | IBW = 100lbs + 5lbs * [(Height in inches) - 60] |
+| Miller (Male) | IBW = 56.2kg + 1.41kg * [(Height in inches) - 60] |
+| Miller (Female) | IBW = 53.1kg + 1.36kg * [(Height in inches) - 60] |
+| Robinson (Male) | IBW = 52kg + 1.9kg * [(Height in inches) - 60] |
+| Robinson (Female) | IBW = 49kg + 1.7kg * [(Height in inches) - 60] |
 
 **Parameters**
 
