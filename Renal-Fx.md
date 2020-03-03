@@ -32,7 +32,7 @@
 - Not validated in pediatric patients (<18 years old)
 - Do not use if patient's renal function is unstable (e.g. acute kidney injury)
 - If serum creatinine <1.0 mg/dL and patient has low muscle mass, consider adjusting the serum creatinine to 1 mg/dL
-- If patient is obese (patient’s actual weight is 20-30% over his or her ideal body weight), use adjusted body weight for Cockcroft-Gault equation
+- If patient is obese (patient’s actual weight is 20-30% over his or her ideal body weight), use adjusted body weight for the Cockcroft-Gault equation
 - The Salazar-Corcoron equation was designed to estimate creatinine clearance in obese patients
 
 **References**
@@ -77,6 +77,8 @@
 | Stage 5 | Kidney **failure** | <15 | <15 |
 
 **Notes**
+- Both equations provide eGFR values that are normalized to a BSA of 1.73 m<sup>2</sup>
+- Consider converting eGFR (in mL/min/1.73<sup>2</sup>) to actual eGFR (in mL/min) if patient is very small or very large 
 - Actual eGFR (in mL/min) = eGFR * BSA / 1.73
 
 **References**
