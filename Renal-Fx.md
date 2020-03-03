@@ -8,12 +8,15 @@
 | Name | Equation |
 | --- | --- |
 | Cockcroft-Gault | CrCl = ((140 - Age) * Weight) / (72 * sCr) * 0.85 (if female) |
+| Salazar-Corcoran (Male) | CrCl = (137 - Age) * [(0.285 * (Weight in kg)) + (12.1 * (Height in m)<sup>2</sup>] / (51 * sCr) |
+| Salazar-Corcoran (Female) | CrCl = (146 - Age) * [(0.287 * (Weight in kg)) + (9.74 * (Height in m)<sup>2</sup>] / (60 * sCr) |
 
 **Parameters**
 
 | Name | Type | Required | Notes |
 | --- | --- | --- | --- |
 | `Age` | Number | Yes | Age in years. |
+| `Height` | String | Yes | Height in centimeters or inches. Height in inches may be formatted as 5'10". |
 | `Weight` | Number | Yes | Weight in kilograms or pounds. |
 | `sCr` | Number | Yes | Serum creatinine in mg/dL. |
 | `Female` | Boolean | Yes | Sex. [True=Female; False=Male] |
@@ -30,9 +33,11 @@
 - Do not use if patient's renal function is unstable (e.g. acute kidney injury)
 - If serum creatinine <1.0 mg/dL and patient has low muscle mass, consider adjusting the serum creatinine to 1 mg/dL
 - If patient is obese (patient’s actual weight is 20-30% over his or her ideal body weight), use adjusted body weight
+- The Salazar-Corcoron equation was designed to estimate creatinine clearance in obese patients
 
 **References**
-- [Cockcroft DW, Gault MH. Prediction of creatinine clearance from serum creatinine. Nephron 1976;16(1):31-41](https://www.ncbi.nlm.nih.gov/pubmed/1244564)
+- [Cockcroft DW, Gault MH. Prediction of creatinine clearance from serum creatinine. *Nephron*. 1976;16(1):31-41](https://www.ncbi.nlm.nih.gov/pubmed/1244564)
+- [Salazar DE, Corcoran GB. Predicting creatinine clearance and renal drug clearance in obese patients from estimated fat-free body mass. *Am J Med*. 1988;84:1053-60.](https://www.ncbi.nlm.nih.gov/pubmed/3376975)
 
 ## Estimated Glomerular Filtration Rate (eGFR)
 **Functions**
@@ -43,8 +48,8 @@
 
 | Name | Equation |
 | --- | --- |
-| MDRD | eGFR = 175 * sCr<sup>-1.154</sup> * Age<sup>-0.203</sup> * 0.742 (if female) * 1.212 (if black) |
-| CKDEPI | eGFR = 141 * min(sCr/k, 1)<sup>a</sup> * max(sCr/k, 1)<sup>-1.209</sup> * 0.993<sup>Age</sup> * 1.018 (if female) * 1.159 (if black) |
+| MDRD (2006) | eGFR = 175 * sCr<sup>-1.154</sup> * Age<sup>-0.203</sup> * 0.742 (if female) * 1.212 (if black) |
+| CKDEPI (2009) | eGFR = 141 * min(sCr/k, 1)<sup>a</sup> * max(sCr/k, 1)<sup>-1.209</sup> * 0.993<sup>Age</sup> * 1.018 (if female) * 1.159 (if black) |
 
 **Parameters**
 
@@ -72,4 +77,9 @@
 | Stage 5 | Kidney **failure** | <15 | <15 |
 
 **Notes**
+- Actual eGFR (in mL/min) = eGFR * BSA / 1.73
+
+**References**
+- [Levey AS, Coresh J, Greene T, et al. Using standardized serum creatinine values in the modification of diet in renal disease study equation for estimating glomerular filtration rate. *Ann Intern Med*. 2006;145(4):247-254.](https://www.ncbi.nlm.nih.gov/pubmed/16908915)
+- [Levey et al. A New Equation to Estimate Glomerular Filtration Rate. *Ann Intern Med*. 2009;150:604-612.](https://www.ncbi.nlm.nih.gov/pubmed/19414839)
 - [National Kidney Foundation](https://www.kidney.org/atoz/content/gfr)
