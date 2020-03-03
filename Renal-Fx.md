@@ -32,7 +32,7 @@
 - Not validated in pediatric patients (<18 years old)
 - Do not use if patient's renal function is unstable (e.g. acute kidney injury)
 - If serum creatinine <1.0 mg/dL and patient has low muscle mass, consider adjusting the serum creatinine to 1 mg/dL
-- If patient is obese (patient’s actual weight is 20-30% over his or her ideal body weight), use adjusted body weight
+- If patient is obese (patient’s actual weight is 20-30% over his or her ideal body weight), use adjusted body weight for Cockcroft-Gault equation
 - The Salazar-Corcoron equation was designed to estimate creatinine clearance in obese patients
 
 **References**
