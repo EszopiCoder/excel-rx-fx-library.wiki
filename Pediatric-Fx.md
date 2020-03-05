@@ -41,3 +41,6 @@
 | Type | Notes |
 | --- | --- |
 | Number | eGFR in mL/min/1.73m<sup>2</sup> |
+
+**References**
+- [Schwartz GJ and Work DF. Measurement and estimation of GFR in children and adolescents. J Am Soc Nephrol. 2009; Nov; 4(11): 1832-643.](https://www.ncbi.nlm.nih.gov/pubmed/19820136)
