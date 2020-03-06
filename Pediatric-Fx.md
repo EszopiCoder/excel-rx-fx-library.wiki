@@ -18,6 +18,9 @@
 | --- | --- |
 | Number | AdjAge in months |
 
+**Notes**
+- Should only be used if the baby's chronological age is less than 3 years old
+
 ## Estimated Glomerular Filtration Rate (eGFR)
 **Function**
 - `Rx_PEDS_GFR_BS(Height,sCr,[Metric])`
@@ -41,6 +44,9 @@
 | Type | Notes |
 | --- | --- |
 | Number | eGFR in mL/min/1.73m<sup>2</sup> |
+
+**Notes**
+- For use in children 1-18 years old
 
 **References**
 - [Schwartz GJ and Work DF. Measurement and estimation of GFR in children and adolescents. J Am Soc Nephrol. 2009; Nov; 4(11): 1832-643.](https://www.ncbi.nlm.nih.gov/pubmed/19820136)
