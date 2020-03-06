@@ -3,7 +3,7 @@
 - `Rx_PEDS_AdjAge(Age,GA)`
 
 **Equation**
-- AdjAge = Chronological Age - ((40 - GA) / 4)
+- AdjAge = (Chronological Age) - [(40 - GA) / 4]
 
 **Parameters**
 
@@ -20,6 +20,7 @@
 
 **Notes**
 - Should only be used if the baby's chronological age is less than 3 years old
+- To calculate GA, use the following Excel formula: `=DATEDIF("[1st day of last menstrual period]","[Date of Birth]","d")/7`
 
 ## Estimated Glomerular Filtration Rate (eGFR)
 **Function**
@@ -47,6 +48,9 @@
 
 **Notes**
 - For use in children 1-18 years old
+- Equations provide eGFR values that are normalized to a BSA of 1.73 m<sup>2</sup>
+- Consider converting eGFR (in mL/min/1.73m<sup>2</sup>) to actual eGFR (in mL/min) if patient is very small or very large 
+- Actual eGFR (in mL/min) = eGFR * BSA / 1.73
 
 **References**
 - [Schwartz GJ and Work DF. Measurement and estimation of GFR in children and adolescents. J Am Soc Nephrol. 2009; Nov; 4(11): 1832-643.](https://www.ncbi.nlm.nih.gov/pubmed/19820136)
