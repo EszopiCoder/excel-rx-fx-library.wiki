@@ -98,6 +98,14 @@ Each of these functions were tested using the following parameters. Outputs shou
 | 50 | 70 | 0.9 | TRUE | TRUE | 82.639 |
 | 50 | 70 | 0.9 | TRUE | | 82.639 |
 
+**Salazar-Corcoran Formula**
+| `Age` | `Height` | `Weight` | `sCr` | `Female` | `Metric` | Output |
+| --- | --- | --- | --- | --- | --- | --- |
+| 50 | 5'9" | 230 | 0.9 | TRUE | FALSE | 106 |
+| 50 | 69 | 230 | 0.9 | TRUE | FALSE | 106 |
+| 50 | 173 | 100 | 0.9 | FALSE | TRUE | 123 |
+| 50 | 173 | 100 | 0.9 | FALSE | | 123 |
+
 ## Glomerular Filtration Rate (GFR)
 **CKDEPI Formula**
 
