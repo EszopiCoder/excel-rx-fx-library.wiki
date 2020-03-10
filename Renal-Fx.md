@@ -79,7 +79,7 @@
 
 **Notes**
 - Both equations provide eGFR values that are normalized to a BSA of 1.73 m<sup>2</sup>
-- Consider converting eGFR (in mL/min/1.73<sup>2</sup>) to actual eGFR (in mL/min) if patient is very small or very large 
+- Consider converting eGFR (in mL/min/1.73m<sup>2</sup>) to actual eGFR (in mL/min) if patient is very small or very large 
 - Actual eGFR (in mL/min) = eGFR * BSA / 1.73
 
 **References**
