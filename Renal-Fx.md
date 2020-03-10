@@ -1,6 +1,7 @@
 ## Creatinine Clearance (CrCl)
 **Function**
 - `Rx_CrCl_CG(Age,Weight,sCr,Female,[Metric])`
+- `Rx_CrCl_SC(Age,Height,Weight,sCr,Female,[Metric])`
 
 
 **Equations**
