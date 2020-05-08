@@ -126,7 +126,7 @@
 | Number | AdjBW in kilograms. |
 
 **Notes**
-- Only use in obese patients (if a patient’s actual weight is 20-30% over his or her ideal body weight)
+- Only use in obese patients (if a patient’s actual weight is greater than 20-30% of his or her ideal body weight)
 
 **References**
 - [Blouin RA, Mann HJ, Griffen WO, et al. Tobramycin pharmacokinetics in morbidly obese patients. *Clin Pharmacol Ther*. 1979;26:508-12.](https://www.ncbi.nlm.nih.gov/pubmed/487698)
@@ -161,7 +161,7 @@
 | Number | LBW in kilograms. |
 
 **Notes**
-- Only use in obese patients (if a patient’s actual weight is 20-30% over his or her ideal body weight)
+- Only use in obese patients (if a patient’s actual weight is greater than 20-30% of his or her ideal body weight)
 
 **References**
 - [Janmahasatian S, Duffull SB, Ash S, et al. Quantification of lean body weight. *Clin Pharmacokinet*. 2000;39:215-31.](https://www.ncbi.nlm.nih.gov/pubmed/16176118)
