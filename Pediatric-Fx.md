@@ -9,7 +9,7 @@
 
 | Name | Type | Required | Notes |
 | --- | --- | --- | --- |
-| `Age` | number | Yes | Age in **months**. |
+| `AgeMos` | number | Yes | Age in **months**. |
 | `GA` | number | Yes | Gestational age: Age from date of mother's first day of last menstrual period to date of birth in weeks. |
 
 **Returns**
@@ -54,3 +54,43 @@
 
 **References**
 - [Schwartz GJ and Work DF. Measurement and estimation of GFR in children and adolescents. J Am Soc Nephrol. 2009; Nov; 4(11): 1832-643.](https://www.ncbi.nlm.nih.gov/pubmed/19820136)
+
+## Growth Chart Percentiles
+**Functions**
+| Age Range | Function Name |
+| --- | --- |
+| 0 to 36 months | `Rx_PEDS_LenAgeInf(Height,AgeMos,[Female])` |
+| 0 to 36 months | `Rx_PEDS_WtAgeInf(Weight,AgeMos,[Female])` |
+| 0 to 36 months | `Rx_PEDS_HcAgeInf(HC,AgeMos,[Female])` |
+| 0 to 36 months | `Rx_PEDS_WtLenInf(Weight,Height,[Female])` |
+| 2 to 20 years | `Rx_PEDS_StatAge(Height,AgeMos,[Female])` |
+| 2 to 20 years | `Rx_PEDS_WtAge(Weight,AgeMos,[Female])` |
+| 2 to 20 years | `Rx_PEDS_BmiAge(BMI,AgeMos,[Female])` |
+| 2 to 5 years | `Rx_PEDS_WtStat(Weight,Height,[Female])` |
+
+**Equation**
+- Z = [(Value / M)<sup>L</sup> - 1] / (L * S)
+
+**Parameters**
+| Name | Type | Required | Notes |
+| --- | --- | --- | --- |
+| AgeMos | Single | Yes | Age in **months**; must be in increments of 0.5 |
+| Height | Single | Yes | Height/Length/Stature in cm. |
+| Weight | Single | Yes | Weight in kg. |
+| BMI | Single | Yes | BMI in kg/m<sup>2</sup>. |
+| HC | Single | Yes | Head circumference in cm. |
+| Female | Single | Yes | Sex. [True=Female; False=Male] |
+
+**Returns**
+
+| Type | Notes |
+| --- | --- |
+| Number | Percentile in % |
+
+**Notes**
+- Not all parameters are used for all functions.
+
+**References**
+- [CDC Growth Charts](https://www.cdc.gov/growthcharts/clinical_charts.htm)
+- [CDC Percentile Data Files with LMS Values](https://www.cdc.gov/growthcharts/percentile_data_files.htm)
+- [Cole TJ, Bellizzi MC, Flegal KM, Dietz WH. Establishing a standard definition for child overweight and obesity worldwide: international survey. BMJ. 2000;320(7244):1240‐1243. doi:10.1136/bmj.320.7244.1240](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC27365/)
