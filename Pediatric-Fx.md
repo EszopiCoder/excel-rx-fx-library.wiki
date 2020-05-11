@@ -75,10 +75,10 @@
 | Name | Type | Required | Notes |
 | --- | --- | --- | --- |
 | `AgeMos` | Single | Yes | Age in **months**; must be in increments of 0.5 |
-| `Height` | Single | Yes | Height/Length/Stature in cm. |
-| `Weight` | Single | Yes | Weight in kg. |
+| `Height` | Single | Yes | Height/Length/Stature in centimeters. |
+| `Weight` | Single | Yes | Weight in kilograms. |
 | `BMI` | Single | Yes | BMI in kg/m<sup>2</sup>. |
-| `HC` | Single | Yes | Head circumference in cm. |
+| `HC` | Single | Yes | Head circumference in centimeters. |
 | `Female` | Boolean | Yes | Sex. [True=Female; False=Male] |
 
 **Returns**
@@ -89,6 +89,7 @@
 
 **Notes**
 - Not all parameters are used for all functions.
+- For functions `Rx_PEDS_LenAgeInf()` and `Rx_PEDS_WtLenInf()`, the `Height` parameter must be measured with recumbent height (infant height is measured while lying down)
 - For functions `Rx_PEDS_WtLenInf()` and `Rx_PEDS_WtStat()`, the `Height` parameter must be entered in increments of 0.5
 
 **References**
