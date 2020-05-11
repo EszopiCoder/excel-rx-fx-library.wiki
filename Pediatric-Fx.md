@@ -57,16 +57,16 @@
 
 ## Growth Chart Percentiles
 **Functions**
-| Age Range | Function Name |
-| --- | --- |
-| 0 to 36 months | `Rx_PEDS_LenAgeInf(Height,AgeMos,Female)` |
-| 0 to 36 months | `Rx_PEDS_WtAgeInf(Weight,AgeMos,Female)` |
-| 0 to 36 months | `Rx_PEDS_HcAgeInf(HC,AgeMos,Female)` |
-| 0 to 36 months | `Rx_PEDS_WtLenInf(Weight,Height,Female)` |
-| 2 to 20 years | `Rx_PEDS_StatAge(Height,AgeMos,Female)` |
-| 2 to 20 years | `Rx_PEDS_WtAge(Weight,AgeMos,Female)` |
-| 2 to 20 years | `Rx_PEDS_BmiAge(BMI,AgeMos,Female)` |
-| 2 to 5 years | `Rx_PEDS_WtStat(Weight,Height,Female)` |
+| Chart | Age Range | Function Name |
+| --- | --- | --- |
+| Length-for-age | 0 to 36 months | `Rx_PEDS_LenAgeInf(Height,AgeMos,Female)` |
+| Weight-for-age | 0 to 36 months | `Rx_PEDS_WtAgeInf(Weight,AgeMos,Female)` |
+| Head circumference-for-age | 0 to 36 months | `Rx_PEDS_HcAgeInf(HC,AgeMos,Female)` |
+| Weight-for-length | 0 to 36 months | `Rx_PEDS_WtLenInf(Weight,Height,Female)` |
+| Stature-for-age | 2 to 20 years | `Rx_PEDS_StatAge(Height,AgeMos,Female)` |
+| Weight-for-age | 2 to 20 years | `Rx_PEDS_WtAge(Weight,AgeMos,Female)` |
+| BMI-for-age | 2 to 20 years | `Rx_PEDS_BmiAge(BMI,AgeMos,Female)` |
+| Weight-for-stature | 2 to 5 years | `Rx_PEDS_WtStat(Weight,Height,Female)` |
 
 **Equation**
 - Z = [(Value / M)<sup>L</sup> - 1] / (L * S)
