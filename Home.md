@@ -23,16 +23,16 @@ Troubleshooting or having other issues? See the [FAQ page](https://github.com/Es
 ### Pediatrics
 - [Adjusted Age (or Corrected Age)](https://github.com/EszopiCoder/excel-rx-fx-library/wiki/Pediatric-Fx#adjusted-age-corrected-age)
 - [Estimated Glomerular Filtration Rate (eGFR); Bedside-Schwartz](https://github.com/EszopiCoder/excel-rx-fx-library/wiki/Pediatric-Fx#estimated-glomerular-filtration-rate-egfr)
+- [Growth Chart Percentiles](https://github.com/EszopiCoder/excel-rx-fx-library/wiki/Pediatric-Fx#growth-chart-percentiles)
 
 ## Parameter Units:
 | Name | Parameter(s) | Metric | US | Other |
 | --- | --- | --- | --- | --- |
 | Height | `Height` | centimeters | inches |
 | Weight | `Weight` | kilograms | pounds |
-| Age | `Age` | | | years/months* |
+| Age | `Age` | | | years |
+| Age | `AgeMos` | | | months |
 | Serum Creatinine | `sCr` | mg/dL |
 | Blood sugar | `Actual`, `Target` | mg/dL |
 | Insulin dose | `TDD` | | | units |
 | Carbohydrates | `Carbs` | grams |
-
-*Only provide age in months for the [adjusted age formula](https://github.com/EszopiCoder/excel-rx-fx-library/wiki/Pediatric-Fx#adjusted-age-corrected-age)
