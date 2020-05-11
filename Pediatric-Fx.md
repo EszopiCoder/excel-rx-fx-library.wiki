@@ -59,14 +59,14 @@
 **Functions**
 | Age Range | Function Name |
 | --- | --- |
-| 0 to 36 months | `Rx_PEDS_LenAgeInf(Height,AgeMos,[Female])` |
-| 0 to 36 months | `Rx_PEDS_WtAgeInf(Weight,AgeMos,[Female])` |
-| 0 to 36 months | `Rx_PEDS_HcAgeInf(HC,AgeMos,[Female])` |
-| 0 to 36 months | `Rx_PEDS_WtLenInf(Weight,Height,[Female])` |
-| 2 to 20 years | `Rx_PEDS_StatAge(Height,AgeMos,[Female])` |
-| 2 to 20 years | `Rx_PEDS_WtAge(Weight,AgeMos,[Female])` |
-| 2 to 20 years | `Rx_PEDS_BmiAge(BMI,AgeMos,[Female])` |
-| 2 to 5 years | `Rx_PEDS_WtStat(Weight,Height,[Female])` |
+| 0 to 36 months | `Rx_PEDS_LenAgeInf(Height,AgeMos,Female)` |
+| 0 to 36 months | `Rx_PEDS_WtAgeInf(Weight,AgeMos,Female)` |
+| 0 to 36 months | `Rx_PEDS_HcAgeInf(HC,AgeMos,Female)` |
+| 0 to 36 months | `Rx_PEDS_WtLenInf(Weight,Height,Female)` |
+| 2 to 20 years | `Rx_PEDS_StatAge(Height,AgeMos,Female)` |
+| 2 to 20 years | `Rx_PEDS_WtAge(Weight,AgeMos,Female)` |
+| 2 to 20 years | `Rx_PEDS_BmiAge(BMI,AgeMos,Female)` |
+| 2 to 5 years | `Rx_PEDS_WtStat(Weight,Height,Female)` |
 
 **Equation**
 - Z = [(Value / M)<sup>L</sup> - 1] / (L * S)
@@ -79,7 +79,7 @@
 | Weight | Single | Yes | Weight in kg. |
 | BMI | Single | Yes | BMI in kg/m<sup>2</sup>. |
 | HC | Single | Yes | Head circumference in cm. |
-| Female | Single | Yes | Sex. [True=Female; False=Male] |
+| Female | Boolean | Yes | Sex. [True=Female; False=Male] |
 
 **Returns**
 
